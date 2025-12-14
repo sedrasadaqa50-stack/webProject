@@ -1,0 +1,598 @@
+/* ===== GLOBAL STYLES ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body{
+  line-height:1.6;
+  color:#333;
+}
+
+a{
+  text-decoration:none;
+  color:#333;
+}
+
+section{
+  padding:60px 80px;
+}
+
+.section.gray{
+  background:#f9f9f9;
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 80px;
+  background:#fff;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+.navbar nav a{
+  margin:0 15px;
+  font-weight:500;
+}
+
+.icons img{
+  width:24px;
+  margin-left:15px;
+  cursor:pointer;
+}
+
+/* ===== HERO ===== */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:60px 80px;
+  background:#e0f7fa;
+}
+
+.hero-text h1{
+  font-size:48px;
+  margin-bottom:20px;
+}
+
+.hero-text h1 span{
+  color:#2bbbad;
+}
+
+.hero-text p{
+  margin-bottom:20px;
+  font-size:16px;
+}
+
+.hero-text button{
+  padding:12px 28px;
+  background:#2bbbad;
+  color:#fff;
+  border:none;
+  cursor:pointer;
+  font-size:14px;
+}
+
+.hero-books img{
+  width:120px;
+  margin-left:15px;
+}
+
+/* Properties Section */
+.properties {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 50px auto;
+}
+
+.properties .card {
+  flex: 1 1 220px;
+  background-color: #f5f5f5; /* خلفية فاتحة للكارت */
+  border-radius: 10px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  border: 2px solid #0077b6; /* اللون الأزرق للإطار */
+  transition: 0.3s;
+}
+
+.properties .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+}
+
+.properties .card i {
+  font-size: 40px;
+  color: #0077b6; /* لون الايقونات */
+  margin-bottom: 15px;
+}
+
+.properties .card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #05010d;
+}
+
+.properties .card p {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* About Us Section */
+/*.about-us {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 50px auto;
+}
+
+
+
+/* ===== ABOUT US ===== */
+.about{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.about-img img{
+  width:420px;
+}
+
+.about-text{
+  width:45%;
+}
+
+.about-text h2{
+  font-size:30px;
+  margin-bottom:20px;
+}
+
+.about-text p{
+  font-size:14px;
+  color:#555;
+  line-height:1.6;
+  margin-bottom:20px;
+}
+
+.about-text button{
+  padding:12px 28px;
+  background:#2bbbad;
+  color:#fff;
+  border:none;
+  cursor:pointer;
+  font-size:14px;
+}
+
+/* =============== FEATURED BOOKS ================= */
+.books {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.scrollable {
+  display: flex;       /* تأكد أن scrollable نفسها flex */
+  overflow-x: auto;
+  flex-wrap: nowrap;
+  padding-bottom: 10px;
+}
+
+.scrollable::-webkit-scrollbar {
+  height: 8px;
+}
+
+.scrollable::-webkit-scrollbar-thumb {
+  background: #2bbbad;
+  border-radius: 4px;
+}
+
+/* تثبيت حجم البطاقة بالكامل */
+.scrollable .card {
+  flex: 0 0 auto;          /* لا ينمو ولا يتقلص */
+  width: 170px;            /* حجم ثابت للعرض */
+  height: auto;            /* أو حدد ارتفاع ثابت إذا أحببت */
+  box-sizing: border-box;  /* يمنع padding أو border من توسيع البطاقة */
+}
+
+/* ضبط الصور داخل البطاقة */
+.scrollable .card img {
+  width: 100%;           /* الصور تأخذ كامل عرض البطاقة */
+  height: auto;
+  display: block;
+}
+
+
+/* =============== NEW ARRIVALS ==================== */
+.arrivals-grid{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:20px;
+  margin-top:30px;
+}
+
+@media (max-width:992px){
+  .arrivals-grid{
+    grid-template-columns:repeat(3,1fr);
+  }
+}
+
+@media (max-width:576px){
+  .arrivals-grid{
+    grid-template-columns:1fr;
+  }
+}
+.arrivals-grid{
+  grid-template-columns: repeat(4, 1fr);
+}
+
+
+/* ===== DIGITAL BOOK ===== */
+.digital-book {
+  background-image: url("image/banner.jpg");
+  background-size: contain;   /* 👈 تبين الصورة كاملة */
+  background-position: center;
+  background-repeat: no-repeat;
+
+  min-height: 600px;
+  padding: 80px 20px;
+  color: white;
+}
+
+
+
+.digital-book h2 {
+  font-size: 32px;
+  color: #0077b6;
+  margin-bottom: 15px;
+}
+
+.digital-book p {
+  font-size: 18px;
+  color: #023e8a;
+  margin-bottom: 25px;
+}
+
+.digital-book .btn {
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: #0096c7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.digital-book .btn:hover {
+  background-color: #023e8a;
+}
+
+
+/* ===== REVIEWS SECTION UPDATED ===== */
+.reviews-section .reviews {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr)) !important;
+  gap: 2rem !important;
+  justify-items: center !important;
+}
+
+.reviews-section .reviews .review-card {
+  background: #fff !important;
+  border-radius: 1rem !important;
+  padding: 2rem !important;
+  width: 100% !important;
+  max-width: 30rem !important;
+  text-align: center !important;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1) !important;
+  transition: transform 0.3s, box-shadow 0.3s !important;
+}
+
+.reviews-section .reviews .review-card:hover {
+  transform: translateY(-5px) !important;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15) !important;
+}
+
+.reviews-section .reviews .review-card img {
+  width: 80px !important;
+  height: 80px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  margin-bottom: 1rem !important;
+}
+
+.reviews-section .reviews .review-card h3 {
+  font-size: 1.6rem !important;
+  margin-bottom: 0.5rem !important;
+  color: #000 !important;
+}
+
+.reviews-section .reviews .review-card p {
+  font-size: 1.4rem !important;
+  color: #555 !important;
+  line-height: 1.5 !important;
+}
+
+.reviews-section .reviews .review-card .stars {
+  margin-top: 1rem !important;
+  color: var(--primary-blue) !important;
+}
+
+.reviews-section .reviews .review-card .stars i {
+  margin: 0 0.2rem !important;
+}
+
+
+/* ===== BLOG ===== */
+/* ---------- BLOG SECTION ---------- */
+.blog {
+  padding: 5rem 2rem;
+  background: #f9f9f9;
+}
+
+.blog .section-title {
+  text-align: center;
+  font-size: 3.5rem; /* تصغير العنوان */
+  font-weight: bold;
+  margin-bottom: 3rem;
+  color: var(--netural-black);
+}
+
+.blog .blog-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 2rem; /* تقليل المسافة بين البطاقات */
+  row-gap: 2rem;
+  justify-items: center;
+}
+
+.blog .blog-container .blog-card {
+  background: #fff;
+  border: 0.2rem solid var(--primary-blue); /* إضافة إطار */
+  border-radius: 0.8rem;
+  overflow: hidden;
+  max-width: 28rem; /* تصغير حجم البطاقة */
+  box-shadow: 0 0.2rem 0.5rem rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.blog .blog-container .blog-card:hover {
+  background: var(--primary-blue);
+  box-shadow: 0 0 4px 1px var(--primary-blue);
+}
+
+.blog .blog-container .blog-card .card-img-blog {
+  width: 100%;
+  height: 16rem; /* تصغير الصورة */
+  object-fit: cover;
+}
+
+.blog .blog-container .blog-card .blog-padding {
+  padding: 1rem;
+}
+
+.blog .blog-container .blog-card .bloger {
+  color: var(--primary-blue);
+  font-size: 1rem; /* تصغير حجم الكاتب */
+  margin-bottom: 0.5rem;
+}
+
+.blog .blog-container .blog-card .blog-paragraph {
+  font-size: 1.2rem; /* تصغير النص */
+  color: var(--netural-black);
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+  text-align: justify;
+}
+
+.blog .blog-container .blog-card .blog-icons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.blog .blog-container .blog-card .bxs-calendar,
+.blog .blog-container .blog-card .blog-icons i:nth-child(2) {
+  color: var(--primary-blue);
+  font-size: 1.2rem;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 1024px) {
+  .blog .blog-container {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 1.5rem;
+  }
+
+  .blog .blog-container > :nth-child(3) {
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
+
+  .blog .blog-container .blog-card .card-img-blog {
+    height: 14rem;
+  }
+
+  .blog .blog-container .blog-card .blog-paragraph {
+    font-size: 1rem;
+  }
+
+  .blog .blog-container .blog-card .bloger {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 415px) {
+  .blog .blog-container {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .blog .blog-container .blog-card {
+    max-width: 100%;
+  }
+
+  .blog .blog-container .blog-card .card-img-blog {
+    height: 12rem;
+  }
+
+  .blog .section-title {
+    font-size: 2.5rem;
+  }
+
+  .blog .blog-container .blog-card .blog-paragraph {
+    font-size: 0.9rem;
+  }
+
+  .blog .blog-container .blog-card .bloger {
+    font-size: 0.8rem;
+  }
+}
+
+
+
+/* ===== FOOTER ===== */
+/* Footer Styles */
+/* Footer Styles */
+.footer {
+  background-color: #f0f0f0; /* خلفية رمادية فاتحة */
+  color: black;
+  padding: 60px 20px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-col {
+  flex: 1 1 200px;
+}
+
+.footer-col h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: black;
+}
+
+.footer-col p,
+.footer-col li,
+.footer-col a {
+  font-size: 14px;
+  color: black;
+  line-height: 1.6;
+  text-decoration: none;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a:hover {
+  color: #0077b6; /* لون عند المرور */
+}
+
+.footer-logo {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  color: black;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #0077b6;
+}
+
+.newsletter {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.newsletter input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.newsletter button {
+  padding: 8px 15px;
+  border: none;
+  background-color: #0077b6;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.newsletter button:hover {
+  background-color: #005f8a;
+}
+
+.footer-bottom {
+  border-top: 1px solid #ccc;
+  padding-top: 15px;
+  margin-top: 30px;
+  text-align: center;
+  font-size: 14px;
+  color: black;
+}
+
+
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+  .hero{
+    flex-direction:column;
+    text-align:center;
+  }
+  .hero-books{
+    margin-top:30px;
+  }
+  .about{
+    flex-direction:column;
+    text-align:center;
+  }
+  .about-text{
+    width:100%;
+    margin-top:20px;
+  }
+  .digital-books, .blogs, .reviews{
+    flex-direction:column;
+    align-items:center;
+  }
+  .digital-card, .blog, .review, .card{
+    min-width:80%;
+  }
+}
